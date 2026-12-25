@@ -1,0 +1,11 @@
+*
+!.gitignore
+!audit12.py
+!review12.py
+data/
+dataset/
+*.zip
+*.tar
+*.pth
+*.bin
+*.safetensors
